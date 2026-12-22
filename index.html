@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>นพรัตน์ แก้วนิ่ม (เทน) | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--sun:#facc15;--flame:#f97316;--ink:#2b2118;--mute:#7a6a5c;--bg:#fff7e6;--card:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Prompt',sans-serif;color:var(--ink);background:var(--bg);padding:24px 16px;line-height:1.7}
+main{max-width:600px;margin:auto;background:var(--card);border:3px solid var(--ink);border-radius:28px;overflow:hidden;box-shadow:10px 10px 0 var(--flame)}
+header{height:150px;background:radial-gradient(circle at 80% 120%,#fff3 0 70px,transparent 71px),linear-gradient(100deg,var(--sun),var(--flame))}
+.body{padding:0 28px 32px;text-align:center}
+.avatar{width:136px;height:136px;margin:-68px auto 14px;border-radius:50%;border:6px solid var(--card);outline:3px solid var(--ink);background:var(--sun);display:grid;place-items:center;overflow:hidden;font-size:2.5rem;font-weight:700;position:relative}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+h1{font-size:1.65rem;line-height:1.4}
+.sub{color:#c2410c;font-weight:500}
+.small{color:var(--mute);font-size:.85rem}
+section{text-align:left;margin-top:28px;border-top:2px dashed #f4d9a6;padding-top:20px}
+h2{font-size:1.1rem;margin-bottom:10px}
+ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+li{border:2px solid var(--ink);border-radius:99px;padding:4px 16px;background:#fef3c7;font-size:.9rem}
+.work{display:grid;gap:12px}
+.work div{border-left:6px solid var(--flame);background:#fff7ed;border-radius:0 14px 14px 0;padding:12px 16px}
+.work p{color:var(--mute);font-size:.88rem}
+</style>
+</head>
+<body>
+<main>
+  <header></header>
+  <div class="body">
+    <div class="avatar">เทน<img src="seal.jpg" alt="รูปโปรไฟล์" onerror="this.remove()"></div>
+    <h1>นพรัตน์ แก้วนิ่ม (เทน)</h1>
+    <p class="sub">นักศึกษา แผนกวิชาเทคโนโลยีสารสนเทศ</p>
+    <p class="small">ระดับชั้น ปวช. 2.1 วิทยาลัยอาชีวศึกษาพิษณุโลก</p>
+
+    <section>
+      <h2>เกี่ยวกับฉัน</h2>
+      <p>สวัสดีครับ ผมชื่อเทน กำลังเรียนด้านไอที สนใจการทำเว็บ แอป และงานสื่อดิจิทัล</p>
+    </section>
+
+    <section>
+      <h2>สิ่งที่กำลังฝึก</h2>
+      <ul><li>พัฒนาเว็บไซต์</li><li>ออกแบบฐานข้อมูล</li><li>สร้างแอปมือถือ</li><li>แอนิเมชัน</li><li>อิเล็กทรอนิกส์</li></ul>
+    </section>
+
+    <section>
+      <h2>ผลงาน</h2>
+      <div class="work">
+        <div><strong>แอปสารานุกรม NewJeans</strong><p>แอปสำหรับแฟนคลับ สร้างด้วย MIT App Inventor</p></div>
+        <div><strong>Root of Hunger</strong><p>แอนิเมชันกลุ่มเรื่องการเติบโตของต้นไม้ ทำด้วย Adobe Animate</p></div>
+      </div>
+    </section>
+  </div>
+</main>
+</body>
+</html>
